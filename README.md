@@ -8,9 +8,9 @@ This project was developed as part of an **SDE Fullstack Assignment**, focusing 
 
 ## 🚀 Live Demo
 
-- **Frontend (Vercel):** [YOUR_VERCEL_URL](https://airbnb-clone-sandy-eight.vercel.app/)
-- **Backend (Render):** [YOUR_RENDER_URL](https://airbnb-clone-4i85.onrender.com)
-- **API Documentation:** [YOUR_RENDER_URL/docs](https://airbnb-clone-4i85.onrender.com/docs)
+- **Frontend (Vercel):** [VERCEL_URL](https://airbnb-clone-sandy-eight.vercel.app/)
+- **Backend (Render):** [RENDER_URL](https://airbnb-clone-4i85.onrender.com)
+- **API Documentation:** [RENDER_URL/docs](https://airbnb-clone-4i85.onrender.com/docs)
 - **GitHub Repository:** [Airbnb Clone](https://github.com/Sanvi-Bansal/airbnb_clone)
 
 ---
